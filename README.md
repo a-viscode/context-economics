@@ -5,7 +5,7 @@ to prove it rather than to assert it.
 
 ## Research update and roadmap (18 December 2026)
 
-**v1.2.0** is the current research-data release (18 December 2026). It is documentation and research only: the measured code and data release described below remains **v1.1.1**, and no cache code, tests, examples or historical measurements changed. The [research update](RESEARCH-UPDATE-2026-12-18.md) records the December instrumentation pilot, the seven-day retrospective baseline, billing limits and a single-session field observation about volatile context placement; its findings remain provisional or observational where stated. The [roadmap](ROADMAP.md) lists the deferred, incomplete v1.1.2 evidence pack, the planned v1.3.0 memory-hygiene lane (formerly discussed as v1.2.0), the planned v1.4.0 supervisory-delegation lane, and the conditional v1.5.0 backup-and-restore test. Its v1.3.0 section outlines the planned [Obsidian vault integration](ROADMAP.md#obsidian-vault-integration-planned-for-v130-not-measured): a plain Markdown vault beside the host-only memory bundle, with cache-safe injection and maintenance rules. This research-data release does not complete or claim the v1.1.2 controlled cache-evidence pack.
+The repository is now **Context Economics** (`context-economics`), renamed on 18 December 2026 from `Prompt-Cache-Optimization-Billed-vs-Unbilled`. The package name `prompt-cache-ordering` and version **1.2.0** remain unchanged for continuity, and the scope spans cache ordering plus the v1.3.0–v1.5.0 roadmap lanes. **v1.2.0** is the current research-data release (18 December 2026). It is documentation and research only: the measured code and data release described below remains **v1.1.1**, and no cache code, tests, examples or historical measurements changed. The [research update](RESEARCH-UPDATE-2026-12-18.md) records the December instrumentation pilot, the seven-day retrospective baseline, billing limits and a single-session field observation about volatile context placement; its findings remain provisional or observational where stated. The [roadmap](ROADMAP.md), revised later on 18 December 2026, lists the deferred, incomplete v1.1.2 evidence pack, the planned v1.3.0 memory-hygiene lane (formerly discussed as v1.2.0), the planned v1.4.0 supervisory-delegation lane with backup kept bundled in that lane, and the planned v1.5.0 Custom Compaction rules and time models lane. Its v1.3.0 section outlines the planned [Obsidian vault integration](ROADMAP.md#obsidian-vault-integration-planned-for-v130-not-measured): a plain Markdown vault beside the host-only memory bundle, with cache-safe injection and maintenance rules. This research-data release does not complete or claim the v1.1.2 controlled cache-evidence pack.
 
 Most agents resend their entire conversation on every step. Providers discount
 repeated prefixes heavily â€” often 20â€“50Ã— cheaper than fresh input â€” but only if
@@ -307,7 +307,7 @@ after it is single-digit percentages.
 ```
 .gitignore                 local artifacts ignored by git
 RESEARCH-UPDATE-2026-12-18.md  research notes and verification status
-ROADMAP.md                 deferred, planned and conditional lanes
+ROADMAP.md                 deferred and planned lanes (v1.2.0 release through v1.5.0)
 version-history/           immutable snapshots of released versions
 src/prompt-cache.js        ordering, cost model, collapse + bloat guard,
                            prefix-change tracker, stable serializer

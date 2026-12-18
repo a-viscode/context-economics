@@ -1,6 +1,8 @@
 # Roadmap — 18 December 2026
 
-Current package version in this repository: **1.2.0**, the research-data release shipped on 18 December 2026. That release is documentation and research only: it does not change cache code or measurements. **v1.1.1** remains the previous measured code/data release. **v1.1.2** is the deferred, incomplete controlled cache-evidence pack and is not shipped or claimed. The lanes after v1.2.0 are **not shipped**; v1.3.0, v1.4.0 and the conditional v1.5.0 are planning lanes, with no measured results claimed here. For the current evidence and its limits, see the [research update](RESEARCH-UPDATE-2026-12-18.md).
+Current package version in this repository: **1.2.0**, the research-data release shipped on 18 December 2026. That release is documentation and research only: it does not change cache code or measurements. **v1.1.1** remains the previous measured code/data release. **v1.1.2** is the deferred, incomplete controlled cache-evidence pack and is not shipped or claimed. The lanes after v1.2.0 are **not shipped**; v1.3.0, v1.4.0 and v1.5.0 are planning lanes, with no measured results claimed here. For the current evidence and its limits, see the [research update](RESEARCH-UPDATE-2026-12-18.md).
+
+This roadmap was revised later on 18 December 2026. The repository is now **Context Economics** (`context-economics`), renamed from `Prompt-Cache-Optimization-Billed-vs-Unbilled`; the package name `prompt-cache-ordering` and version **1.2.0** remain unchanged. The immutable `version-history/v1.2.0/` snapshot retains the release-day roadmap and is not edited by this revision.
 
 ## At a glance
 
@@ -10,8 +12,8 @@ Current package version in this repository: **1.2.0**, the research-data release
 | v1.1.2 | Deferred, incomplete — not shipped | Seven-day data snapshot plus controlled cache-evidence pack; no snapshot exists. |
 | v1.2.0 | Current release — shipped 18 December 2026 | Research-data update: research notes and roadmap only; no cache code or measurement change. |
 | v1.3.0 | Planned, not shipped | Obsidian vault, RAG and memory hygiene (formerly discussed as v1.2.0; shifted because v1.2.0 is this research-data release). |
-| v1.4.0 | Planned, not shipped | Supervisory delegation; backup stays bundled here only if it is not split out. |
-| v1.5.0 | Conditional, not scheduled | Only if backup is split out: backup-and-restore test only; procedure and acceptance to be specified, not run, not a cache result. |
+| v1.4.0 | Planned, not shipped | Supervisory delegation, with backup kept bundled in this lane. |
+| v1.5.0 | Planned, not shipped | Custom Compaction rules and time models. |
 
 ## v1.1.2 — seven-day data snapshot and controlled cache-evidence pack
 
@@ -62,13 +64,13 @@ A memory-consolidation design dated 8 December 2026 — recorded as **proposed, 
 
 ## v1.4.0 — supervisory delegation
 
-**Status: planned, not shipped.** Planned scope is supervisory delegation. Backup stays bundled in this repository only if it is not split out; the conditional v1.5.0 backup-and-restore test applies only if backup is split out. Details beyond that routing are to be specified; no measured result is claimed.
+**Status: planned, not shipped.** Planned scope is supervisory delegation, with **backup kept bundled in this lane**. No separate backup-only lane is planned now. Details are to be specified; no measured result is claimed.
 
-## v1.5.0 — backup-and-restore test (conditional)
+## v1.5.0 — Custom Compaction rules and time models
 
-**Status: conditional, only if backup is split out — not scheduled, not run.** If backup remains bundled with supervisory delegation in v1.4.0, this separate lane does not apply as currently routed.
+**Status: planned, not shipped.** Planned scope: custom rules for when and how context is compacted, and models for time-dependent effects in long sessions.
 
-Planned scope, if the split happens: the **backup-and-restore test only**. Backup and restore is not cache behavior and must not be claimed as a cache result. The test procedure and acceptance criteria are to be specified; the sources reviewed do not record a detailed test procedure, scope or acceptance criteria. No backup-and-restore test has been run or is claimed.
+Existing evidence already suggests that compaction rewrites history and can trigger a one-time re-prime, and that cache/context economics depend on time (idle gaps, cache lifetime and session age). No rules, model details, numbers or measured outcomes are claimed for this lane yet; design and acceptance criteria are to be specified.
 
 ## How we got here
 
@@ -80,3 +82,4 @@ Dates are WIB. Early entries are grounded in cold-storage daily notes and the re
 - **16–17 December 2026 — memory hygiene and consolidation work.** Vault maintenance records show an archive-only vault reorganisation with a manifest and memory-retrieval quality work targeting repeated and near-duplicate turns on 16 December. On 17 December a mid-week hygiene pass applied protected-store, continuation-split and minimal-tag rules and reported 30 sections split across 22 notes. These are maintenance facts, not measured cache improvements.
 - **17 December 2026 — T0 pilot and the new-session finding.** An independent probe matched the existing usage logger token-for-token on six pilot requests across four fresh sessions. New sessions' first requests already hit 22,528 shared-prefix tokens (~84.2–84.5%), showing that a new session is not necessarily a cold start. True cold T1 required a nonce at the top and had not run; the pilot was provisional and the full v1.1.2 pack remained incomplete.
 - **18 December 2026 — research update published as v1.2.0; evidence pack still deferred.** In one running session, a fresh volatile block placed early in the prompt drove one step to 17.9% hit (22,528 hit / 103,154 miss); the next step recovered to 98.5%, and the 26-step cumulative ratio was 92.6%. This was a single-session observation, not controlled. The research update and roadmap were published as **v1.2.0** (documentation/research data only; package version now **1.2.0**). The v1.1.2 controlled evidence pack remains deferred and incomplete, and no v1.1.2 snapshot is claimed.
+- **18 December 2026 (later) — roadmap revised and repository renamed.** The roadmap was revised to extend the planning lanes to a new v1.5.0: v1.4.0 supervisory delegation keeps backup bundled in that lane, and v1.5.0 now covers Custom Compaction rules and time models, replacing the conditional backup-only lane. The repository was renamed from `Prompt-Cache-Optimization-Billed-vs-Unbilled` to **`context-economics`** (**Context Economics**). Package name `prompt-cache-ordering` and version **1.2.0** are unchanged; the immutable `version-history/v1.2.0/` snapshot retains the release-day roadmap.

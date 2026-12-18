@@ -3,6 +3,15 @@
 Measured releases of this repository. A version changes when the measurements or
 the code they describe change; the date is the day the data was extracted.
 
+## Unreleased — 2026-12-18
+
+Documentation and metadata only. No cache code, tests, examples or historical snapshots changed.
+
+- Repository renamed to **`context-economics`** (**Context Economics**), formerly `Prompt-Cache-Optimization-Billed-vs-Unbilled`. The package name `prompt-cache-ordering` and version **1.2.0** are unchanged for continuity.
+- `ROADMAP.md` revised later on 18 December 2026: v1.4.0 supervisory delegation keeps **backup bundled in that lane**; the new v1.5.0 covers planned **Custom Compaction rules and time models**; the conditional backup-only v1.5.0 lane is removed. No measured outcomes are claimed for the planned lanes.
+- `README.md` updated to note the new repository name and the revised roadmap scope.
+- The `version-history/v1.2.0/` snapshot remains immutable at its release-day content; the existing `v1.2.0` tag is unchanged.
+
 ## 1.2.0 — 2026-12-18
 
 Documentation and research-data release only. Current version: **1.2.0**. No cache code, tests, examples, or historical measurements changed. This release does **not** complete or claim the deferred **v1.1.2** controlled cache-evidence pack, and no v1.1.2 snapshot exists.
